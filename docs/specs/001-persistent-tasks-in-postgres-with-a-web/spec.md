@@ -1,7 +1,7 @@
 ---
 spec_id: 001-persistent-tasks-in-postgres-with-a-web
 title: Persistent tasks in Postgres with a web task list
-status: draft
+status: approved
 priority: P1
 shape: gitops-app
 ---
@@ -73,3 +73,4 @@ None.
 
 - 2026-12-07 created
 - 2026-12-07 priority P1 proposed: P1: normal bug or feature
+- 2026-12-07 approved
