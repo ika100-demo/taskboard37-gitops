@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: taskboard37-web
+  labels:
+    app: taskboard37-web
+    app.kubernetes.io/name: taskboard37-web
+    app.kubernetes.io/part-of: taskboard37
+    app.kubernetes.io/managed-by: gitops-app
+spec:
+  type: ClusterIP
+  selector:
+    app: taskboard37-web
+  ports:
+  - name: http
+    port: 80
+    targetPort: http
